@@ -437,14 +437,45 @@
     <!-- ═══════════════════════════════════════════════════════════
          5. WHY GLOWSWAN / OUR STORY
          ═══════════════════════════════════════════════════════════ -->
-    <section id="story" class="py-20 md:py-28 px-6 lg:px-8 bg-plum-surface">
+    <section id="story" class="scroll-mt-20 py-20 md:py-28 px-6 lg:px-8 bg-plum-surface relative overflow-hidden">
       <div class="max-w-7xl mx-auto">
-        <!-- Pull Quote -->
-        <blockquote class="story-quote text-center mb-16 md:mb-24" data-gsap="story-quote">
-          <p class="font-display italic text-2xl sm:text-3xl md:text-5xl text-gold-light leading-snug max-w-4xl mx-auto">
-            "Your skin deserves its own kind of luxury."
-          </p>
-        </blockquote>
+        <!-- Brand Mascot & Story Spotlight -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center mb-16 md:mb-24">
+          <!-- Mascot Showcase — 5 cols (seamless background blend, no boxy border) -->
+          <div class="story-mascot lg:col-span-5 flex flex-col items-center relative" data-gsap="story-mascot">
+            <div class="mascot-stage relative w-full max-w-sm md:max-w-md flex flex-col items-center">
+              <!-- Soft radial ambient studio aura blending into plum-surface -->
+              <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                <div class="w-[82%] h-[82%] rounded-full bg-gradient-to-br from-gold/15 via-[#3d1830]/40 to-transparent blur-[65px]"></div>
+              </div>
+              <img
+                src="assets/images/glowswan-mascot-plum.png"
+                alt="The GlowSwan brand mascot — a graceful white swan wearing the golden GlowSwan scarf"
+                class="relative z-10 w-full h-auto object-contain transition-transform duration-700 hover:scale-[1.03] drop-shadow-[0_18px_36px_rgba(0,0,0,0.65)]"
+                loading="lazy"
+              />
+              <!-- Signature Pill -->
+              <div class="relative z-20 -mt-2 whitespace-nowrap px-4 py-1.5 rounded-full bg-plum-elevated/90 border border-gold/35 shadow-lg flex items-center gap-2 backdrop-blur-sm">
+                <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+                <span class="text-[11px] font-semibold tracking-[0.2em] uppercase text-gold-light">Graceful · Natural · Caring</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Editorial Pull Quote & Mascot Story — 7 cols -->
+          <blockquote class="story-quote lg:col-span-7 text-center lg:text-left space-y-6" data-gsap="story-quote">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-gold/10 border border-gold/25">
+              <span class="w-1.5 h-1.5 rounded-full bg-gold"></span>
+              <span class="text-[11px] tracking-[0.25em] text-gold-light font-medium uppercase">Meet The GlowSwan</span>
+            </div>
+            <p class="font-display italic text-2xl sm:text-3xl md:text-5xl text-gold-light leading-snug">
+              "Your skin deserves its own kind of luxury."
+            </p>
+            <p class="text-skin-muted text-base md:text-lg leading-relaxed max-w-2xl mx-auto lg:mx-0">
+              More than a mascot, the GlowSwan is a symbol of natural beauty, purity, and harmony. Wrapped in her signature golden scarf, she brings nature's botanical goodness and gentle care to your daily ritual.
+            </p>
+          </blockquote>
+        </div>
 
         <!-- 3-Column USP Grid -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-10 lg:gap-16 mb-16" data-gsap="story-usps">

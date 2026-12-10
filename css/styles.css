@@ -662,3 +662,29 @@ img {
     transform: none;
   }
 }
+
+/* ------------------------------------------------------------
+   18. Brand Mascot Stage Aura
+   ------------------------------------------------------------ */
+.mascot-stage::before {
+  content: '';
+  position: absolute;
+  top: 10%;
+  left: 10%;
+  right: 10%;
+  bottom: 12%;
+  background: radial-gradient(
+    ellipse at center,
+    rgba(212, 175, 55, 0.14) 0%,
+    rgba(61, 24, 48, 0.3) 48%,
+    transparent 74%
+  );
+  filter: blur(32px);
+  z-index: 0;
+  pointer-events: none;
+  transition: opacity 0.6s var(--ease-luxury);
+}
+
+.mascot-stage:hover::before {
+  opacity: 0.95;
+}

@@ -30,6 +30,7 @@ function initAnimations() {
   gsap.set('.collection-header', { opacity: 0, y: 30 });
   gsap.set('.collection-intro',  { opacity: 0, y: 30 });
   gsap.set('.product-card',      { opacity: 0, y: 50 });
+  gsap.set('.story-mascot',      { opacity: 0, y: 35, scale: 0.96 });
   gsap.set('.story-quote',       { opacity: 0, y: 30 });
   gsap.set('.usp-card',          { opacity: 0, y: 30 });
   gsap.set('.order-step',        { opacity: 0, x: -30 });
@@ -183,7 +184,23 @@ function initAnimations() {
   // 6. STORY / USP SECTION
   // ════════════════════════════════════════════════════════════
 
-  // 6a. Story quote — fade in + parallax
+  // 6a. Brand mascot — smooth fade + scale reveal
+  if (document.querySelector('.story-mascot')) {
+    gsap.to('.story-mascot', {
+      opacity: 1,
+      y: 0,
+      scale: 1,
+      duration: 1.0,
+      ease: 'power3.out',
+      scrollTrigger: {
+        trigger: '.story-mascot',
+        start: 'top 85%',
+        toggleActions: 'play none none none',
+      },
+    });
+  }
+
+  // 6b. Story quote — fade in + parallax
   if (document.querySelector('.story-quote')) {
     gsap.to('.story-quote', {
       opacity: 1,
